@@ -1,6 +1,6 @@
 # My First Project
 
-This is a sampl project to practise opening pull requests on GitHub.
+This is a sample project to practice opening pull requests on GitHub.
 
 ## Getting Started
 
@@ -10,4 +10,4 @@ This is a sampl project to practise opening pull requests on GitHub.
 
 ## Contributing
 
-Contributions are wellcome! Please open an issue or pull request if you find a bug or have a suggestion.
+Contributions are welcome! Please open an issue or pull request if you find a bug or have a suggestion.
